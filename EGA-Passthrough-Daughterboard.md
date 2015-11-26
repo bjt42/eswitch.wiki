@@ -1,1 +1,2 @@
 A simple stripboard layout for a RGB passthrough daughterboard. Using this daughterboard it's possible to view both EGA and TGA on a single monitor without changing connections or using an external switchbox.
+![](http://i.imgur.com/Ao50uHK.png)
